@@ -1,16 +1,14 @@
-## Hi there 👋
+# Merhaba, ben Vildan Akçay
 
-<!--
-**vildanakcay/vildanakcay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+5 yılı aşkın süredir kurumsal web uygulamaları, özel yönetim panelleri ve e-ticaret sistemleri geliştiren bir **Full-Stack Web Geliştirici**yim. Bugüne kadar 40'tan fazla web projesinde geliştirme, bakım, sunucu taşıma, dönüşüm/analitik kurgusu ve teknik SEO süreçlerinde aktif görev aldım.
 
-Here are some ideas to get you started:
+### Teknik Odak Alanlarım
+* **Backend & Veritabanı:** PHP, CakePHP (1.3, 2, 4), MySQL, phpMyAdmin, RESTful API, AJAX
+* **Ön Yüz & E-Ticaret:** HTML5, CSS3, Bootstrap, JavaScript, jQuery, Garanti BBVA Sanal POS, iyzico, Resend API
+* **Sunucu & Altyapı:** Cloudflare (DNS, CDN, SSL, R2), RunCloud, DirectAdmin, cPanel, Git & GitHub
+* **SEO, Analitik & AI İş Akışları:** Teknik SEO (SEF URL, Meta, Anahtar Kelime, Site Haritası), GTM, GA4, Search Console, Meta Pixel, Microsoft Clarity, OpenAI Codex, Google Antigravity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Bağlantılar & Vitrin
+* **Portfolyo Vitrini:** [vildanakcay.github.io](https://vildanakcay.github.io)
+* **LinkedIn:** [linkedin.com/in/vildan-akcay](https://www.linkedin.com/in/vildan-akcay)
+* **İletişim:** vildanakcay36@gmail.com
